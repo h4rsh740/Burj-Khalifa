@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XYZ Construction: Engineering the Future</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Persistent Header -->
+    <header id="main-header">
+        <div class="logo">XYZ CONSTRUCTION</div>
+        <nav>
+            <button id="contact-btn">Get a Quote</button>
+        </nav>
+    </header>
+
+    <!-- Canvas Container (Sticky) -->
+    <div id="canvas-container">
+        <canvas id="sequence-canvas"></canvas>
+    </div>
+
+    <!-- Scrollable Content Overlays -->
+    <main id="scroll-content">
+
+        <!-- Section 1: Introduction -->
+        <section class="scroll-section" data-frame="0">
+            <div class="content-box">
+                <h1>Building Beyond Limits</h1>
+                <p>At XYZ Construction, we don't just build structures; we engineer monuments that define skylines. Our
+                    legacy begins with a vision.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Foundation -->
+        <section class="scroll-section" data-frame="30">
+            <div class="content-box right-align">
+                <h2>The Foundation</h2>
+                <p>Every masterpiece starts deep below the surface. Over 190 concrete piles, driven 50 meters into the
+                    earth, form the unbreakable base of the world's tallest tower.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Rising Structure -->
+        <section class="scroll-section" data-frame="60">
+            <div class="content-box">
+                <h2>Engineering Height</h2>
+                <p>With a unique Y-shaped floor plan inspired by the Hymenocallis flower, we minimize wind forces while
+                    maximizing views. The structure climbs higher, floor by floor.</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Cladding -->
+        <section class="scroll-section" data-frame="90">
+            <div class="content-box right-align">
+                <h2>Precision Cladding</h2>
+                <p>Over 26,000 hand-cut glass panels reflect the desert sun. Our advanced curtain wall system withstands
+                    extreme temperatures and wind speeds.</p>
+            </div>
+        </section>
+
+        <!-- Section 5: Inauguration -->
+        <section class="scroll-section" data-frame="120">
+            <div class="content-box center-align">
+                <h2>The Pinnacle</h2>
+                <p>828 meters of steel, glass, and ambition. The Burj Khalifa stands as a testament to human
+                    ingenuity—and XYZ Construction's commitment to excellence.</p>
+                <button class="cta-btn">Start Your Project</button>
+            </div>
+        </section>
+
+        <!-- Spacer for final scroll animation -->
+        <div id="animation-spacer" style="height: 400vh;"></div>
+
+        <!-- Static Content Section (Appears after animation) -->
+        <section id="static-content">
+            <div class="gallery-header">
+                <h2>Our Masterpieces</h2>
+                <p>Delivering excellence across the globe.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                        alt="High Rise">
+                    <div class="gallery-info">
+                        <h3>The Azure Tower</h3>
+                        <p>New York, USA</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+                        alt="Construction">
+                    <div class="gallery-info">
+                        <h3>Eco-Stadium</h3>
+                        <p>London, UK</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+                        alt="Corporate">
+                    <div class="gallery-info">
+                        <h3>Tech Hub HQ</h3>
+                        <p>Singapore</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                        alt="Team">
+                </div>
+                <div class="about-text">
+                    <h2>Committed to Excellence</h2>
+                    <p>For over 30 years, XYZ Construction has been at the forefront of innovation. We combine
+                        cutting-edge technology with traditional craftsmanship to build structures that stand the test
+                        of time.</p>
+                    <button class="cta-btn secondary">Read Our Story</button>
+                </div>
+            </div>
+
+            <footer>
+                <p>&copy; 2026 XYZ Construction. All rights reserved.</p>
+            </footer>
+        </section>
+    </main>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h2>XYZ CONSTRUCTION</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p id="loading-text">Loading Assets... 0%</p>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
